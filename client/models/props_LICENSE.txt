@@ -1,0 +1,30 @@
+props.bin 与 prop_*.webp：家具和摆件
+来源：Poly Haven（https://polyhaven.com），2026-12-25 下载并核对 MD5。
+
+授权：CC0 1.0（公有领域，可免费商用，不要求署名）
+https://creativecommons.org/publicdomain/zero/1.0/
+
+用到的模型：
+  sofa_03
+  ArmChair_01
+  Rockingchair_01
+  Ottoman_01
+  Lantern_01
+  wine_barrel_01
+  tea_set_01
+  mantel_clock_01
+  vintage_grandfather_clock_01
+  wicker_basket_01
+  fancy_picture_frame_01
+  fancy_picture_frame_02
+  book_encyclopedia_set_01
+  wooden_axe_03
+  vintage_oil_lamp
+  side_table_01
+  wooden_bucket_01
+  brass_pot_01
+  stone_fire_pit
+  wooden_crate_01
+  wooden_stool_01
+
+改动：按材质合并、减面、量化，贴图缩小并转为 WebP。脚本见 tools/props/。

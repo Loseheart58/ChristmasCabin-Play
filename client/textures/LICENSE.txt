@@ -1,0 +1,21 @@
+贴图来源与授权，均为 CC0 1.0（公有领域，可免费商用，不要求署名）
+https://creativecommons.org/publicdomain/zero/1.0/
+
+以下取自 Poly Haven（https://polyhaven.com，全站 CC0），2026-12-25 下载并核对 MD5，由 tools/props/textures.py 缩放、旋转和压缩：
+stone*.jpg     castle_wall_varriation
+timber*.jpg    rough_wood
+planks*.jpg    weathered_brown_planks
+boards*.jpg    wood_trunk_wall
+fleece*.jpg    curly_teddy_natural
+fir.webp       用 fir_sapling 模型渲染的带雪枝叶
+
+以下取自 npm 包 aframe-enviropacks 0.10.0，授权见该包的 Readme.md，2026-12-25 核对：
+sky.jpg                    HDRI Haven「winter_lake_01」，取上半球并重新编码
+snow_nor.jpg、snow_disp.jpg CC0 Textures「Snow003」
+bark.jpg、bark_nor.jpg      Texture Haven「bark_brown_02」
+rib.jpg                    CC0 Textures「Fabric026」，转为灰度
+
+以下取自 npm 包 ara3d-data 1.4.0（MakeHuman 社区素材，Margaret Toigo）：
+tweed.jpg                  西装面料局部，转为灰度并处理成可平铺
+
+扫描贴图的处理脚本见 tools/human/bake_scans.py。

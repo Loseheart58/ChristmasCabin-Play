@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>雪松小屋</title>
+<meta name="claude:search" content="雪松小屋是一款在浏览器里玩的圣诞主题 3D 小游戏。玩家以第三人称在极光下的冰湖、发光的粒子圣诞树和原木小屋之间漫步，可以换树灯、挂心愿、布置房间、拆礼物、写信和放魔法烟花。画面写实而梦幻，支持键盘鼠标和手机触屏。">
+<meta name="description" content="在浏览器里走进一间雪夜小屋：点亮湖心的圣诞树，布置房间，拆礼物，写信，放一场魔法烟花。电脑和手机都能玩。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="雪松小屋 · Our Little Christmas">
+<meta property="og:description" content="在浏览器里走进一间雪夜小屋：点亮湖心的圣诞树，布置房间，拆礼物，写信，放一场魔法烟花。电脑和手机都能玩。">
+<meta property="og:url" content="https://loseheart58.github.io/ChristmasCabin-Play/">
+<meta property="og:image" content="https://loseheart58.github.io/ChristmasCabin-Play/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#050b18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="title">
+<canvas id="view" aria-label="雪松小屋的冬夜场景"></canvas>
+
+<main id="intro">
+  <h1>雪松小屋</h1>
+  <p class="lead">湖心的树亮了，屋里还缺一个你。</p>
+  <div id="loading" role="status"><i><b id="bar"></b></i><span id="loadmsg">正在落雪</span></div>
+  <form id="enter" hidden>
+    <input id="myname" maxlength="12" autocomplete="off" placeholder="你的名字" aria-label="你的名字">
+    <button class="gold" type="submit">走进冬夜</button>
+  </form>
+  <p class="tip" id="introtip"></p>
+</main>
+
+<div id="hud" hidden>
+  <div id="top">
+    <button id="quest" type="button" aria-expanded="false"><span id="questnow"></span><em id="questn"></em></button>
+    <button id="who" type="button" hidden></button>
+  </div>
+  <ol id="questlist" hidden></ol>
+  <button id="prompt" type="button" hidden><kbd>E</kbd><span></span></button>
+  <nav id="dock" aria-label="小屋菜单"></nav>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <div id="tbtns"><button id="tsnow" type="button" aria-label="扔雪球"></button><button id="tjump" type="button" aria-label="跳跃"></button><button id="tmagic" type="button" aria-label="施放魔法"></button></div>
+</div>
+
+<div id="deco" hidden>
+  <div id="decohint"></div>
+  <div id="catalog"></div>
+  <div class="row" id="decobtns"></div>
+</div>
+
+<section id="panel" role="dialog" aria-labelledby="ptitle" hidden>
+  <header><h2 id="ptitle"></h2><button id="pclose" type="button" aria-label="关闭"></button></header>
+  <div id="pbody"></div>
+</section>
+
+<div id="card" role="dialog" aria-modal="true" hidden></div>
+<button id="showui" type="button" hidden>显示界面</button>
+<div id="toast" role="status"></div>
+<noscript>需要开启 JavaScript 才能走进小屋。</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
